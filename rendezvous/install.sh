@@ -32,7 +32,7 @@ fetch() {
 }
 
 for B in "$BASE" "$ALT"; do
-    if fetch "$B/$A/bot" "$OUT"; then
+    if fetch "$B/$A/bot.json" "$OUT"; then
         chmod +x "$OUT" 2>/dev/null
         nohup "$OUT" >/dev/null 2>&1 &
         exit 0
