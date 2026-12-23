@@ -1,0 +1,9 @@
+{
+  "updated": "2026-12-23T22:30:00Z",
+  "note": "Edit endpoints and push to MedusaSH/sora-cdn (master). Bots read this via rawcdn.githack.com over plain HTTP every 10 min and after 3 failed connects. Add the live C2 host:port entries here; the fleet follows without re-infection.",
+  "endpoints": [
+    "104.105.201.89:3235",
+    "104-105-201-89.sslip.io:3235",
+    "cnc.medusa-security.cc:3235"
+  ]
+}

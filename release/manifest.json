@@ -1,0 +1,101 @@
+{
+  "archs": {
+    "aarch64": {
+      "bot": {
+        "sha256": "c3802ba3ea59b5a2d56649adb1a3bfb2c21483e45de12942450614fa66fc2661",
+        "size": 663496
+      },
+      "loader": {
+        "sha256": "b76b7363be578976858f79dbdd75257598f98aeb6f860dacc621d9917fd801be",
+        "size": 728920
+      }
+    },
+    "armv5l": {
+      "bot": {
+        "sha256": "805d419eec92a646efe16fd9e2ecf9764fb0889e0655a39cf30c62b0e6f1ae4a",
+        "size": 435536
+      },
+      "loader": {
+        "sha256": "cd7369a115eae213520e731acadb2bcc482aad5051a31e295d82976d7f9708dd",
+        "size": 468160
+      }
+    },
+    "armv6l": {
+      "bot": {
+        "sha256": "805d419eec92a646efe16fd9e2ecf9764fb0889e0655a39cf30c62b0e6f1ae4a",
+        "size": 435536
+      },
+      "loader": {
+        "sha256": "9f3cabd80544111dccc3f7beb81d0b6437702e9f385d613ecf42dc7845d2a9f7",
+        "size": 468160
+      }
+    },
+    "armv7l": {
+      "bot": {
+        "sha256": "805d419eec92a646efe16fd9e2ecf9764fb0889e0655a39cf30c62b0e6f1ae4a",
+        "size": 435536
+      },
+      "loader": {
+        "sha256": "51482c043c833b945f4f2104497f652c3016e0f9239141ba4a88d058880692a1",
+        "size": 468160
+      }
+    },
+    "i686": {
+      "bot": {
+        "sha256": "515443fdc0ce063f81ee98b34c627670ef9db8b91b5a04a99d1f3f54e61146c1",
+        "size": 840644
+      },
+      "loader": {
+        "sha256": "5642bc32351328e995f49cefad8181d994ce802455c7ed3d8a956639477a9694",
+        "size": 914252
+      }
+    },
+    "mips": {
+      "bot": {
+        "sha256": "9da5b615247afaef5738d6872b052dd35c00fad5966d7853ecdea25570ab66f6",
+        "size": 730172
+      },
+      "loader": {
+        "sha256": "0a17d1bcafd665978234386e88e9253390d9a86c8ce37c3f4ecf55841d7fecec",
+        "size": 795632
+      }
+    },
+    "mipsel": {
+      "bot": {
+        "sha256": "c826a5d180493766f428b600b0099ca77ed8133d86c156db6d00b8bcae7491e5",
+        "size": 730172
+      },
+      "loader": {
+        "sha256": "82faaff49cfbfd5dc58fe121d812b8c5ce10c3aad9ffa242f23807bb1e91fc72",
+        "size": 795632
+      }
+    },
+    "riscv64": {
+      "bot": {
+        "sha256": "3766f051f3781cbb85dcd32dbdd4cdfb35a033b17804fc64c78cab9bb6ba26b0",
+        "size": 601936
+      },
+      "loader": {
+        "sha256": "82f86d96151c000a861e2e5ea8387f3cc0f2bf8b17e86f0519d375df0393d00a",
+        "size": 659192
+      }
+    },
+    "x86_64": {
+      "bot": {
+        "sha256": "ada4e1d2001fd78e5b9e58843cab3f657244dbfcd8c186cd3520c7a6669bf1bc",
+        "size": 108064
+      },
+      "loader": {
+        "sha256": "4f87ce450d222ed93442aca792d9c374a36a14e0867f45ecf958aa4c58ddb38a",
+        "size": 83360
+      }
+    }
+  },
+  "generated": "2026-12-23T22:21:27Z",
+  "name": "sora",
+  "payload_host": "rawcdn.githack.com",
+  "payload_ip": "188.114.96.2",
+  "payload_path": "/MedusaSH/sora-cdn/master/release",
+  "payload_port": 80,
+  "version": "2.0.0-github"
+}
